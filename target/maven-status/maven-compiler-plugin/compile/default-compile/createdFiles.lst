@@ -1,0 +1,4 @@
+com\mycompany\cinemagenta\conector\ConnectionDB.class
+com\mycompany\cinemagenta\model\PeliculaDAO.class
+com\mycompany\cinemagenta\model\Pelicula.class
+com\mycompany\cinemagenta\CineMagenta.class
